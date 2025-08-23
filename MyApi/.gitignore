@@ -1,4 +1,9 @@
 .gitignore# Node modules
+bin/
+obj/
+.vs/
+*.user
+*.suo
 node_modules/
 
 # Build output folders
@@ -23,6 +28,4 @@ Thumbs.db
 
 # Code coverage output
 coverage/
-# .NET build artifacts
-[Bb]in/
-[Oo]bj/
+
